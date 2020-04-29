@@ -72,3 +72,65 @@ f = make_incrementor(42)
 f(0)
 # 42
 ```
+
+### List function
+```python
+list.append(x) # append another list
+list.insert(i, x) # i is the position start from 0
+list.remove(x) # remove item
+list.pop([i]) # remove by position; list.pop() returns the last item in the list.
+list.index(x[, start[, end]])
+list.count(x) # Return the number of times x appears in the list.
+list.sort()
+list.copy() 
+# List Comprehensions
+squares = [x**2 for x in range(10)]
+```
+
+### Tuples
+```python
+# immutable sequence data
+t = 12345, 54321, 'hello!'
+```
+
+### Sets
+```python
+# unordered collection with no duplicate elements
+basket = {'apple', 'orange', 'apple', 'pear', 'orange', 'banana'}
+basket = () # empty set
+```
+
+### Dictionaries
+```python
+tel = {'jack': 4098, 'sape': 4139}
+tel['jack']
+# 4098
+dic = {} # empty dictionary
+dict([('sape', 4139), ('guido', 4127), ('jack', 4098)])
+dict(sape=4139, guido=4127, jack=4098)
+# looping in dict
+knights = {'gallahad': 'the pure', 'robin': 'the brave'}
+for k, v in knights.items():
+    print(k, v)
+# gallahad the pure
+# robin the brave
+```
+
+### Handling Exceptions
+```python
+while True:
+    try:
+        x = int(input("Please enter a number: "))
+        break
+    except ValueError:
+        print("Oops!  That was no valid number.  Try again...")
+```
+
+### Classes
+```python
+class classname:
+    def __init__(self, name):
+        self.name = name
+
+classname('Dan')
+```
