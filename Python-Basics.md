@@ -1,6 +1,4 @@
-# Python Basics
-## Data Types
-
+### Data Types
 ```python
 n = 100
 s = "ABC"
