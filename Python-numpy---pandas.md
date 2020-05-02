@@ -1,9 +1,97 @@
 ```python
 import numpy as np
 import pandas as pd
+
+np.__version__
+pd,__version__
 ```
 ### numpy
+```python
+# integer array
+np.array([1, 4, 2, 5, 3])
 
+# zero array
+np.zeros(10, dtype=int)
 
+# like range()
+a = np.arange(3) #array([0, 1, 2])
 
+# random seed
+np.random.seed(0)  
+x1 = np.random.randint(10, size=6)  # One-dimensional array
+x2 = np.random.randint(10, size=(3, 4))  # Two-dimensional array
+x3 = np.random.randint(10, size=(3, 4, 5))  # Three-dimensional array
+print("x3 ndim: ", x3.ndim) #3
+print("x3 shape:", x3.shape) #(3,4,5)
+print("x3 size: ", x3.size) #60
+print("dtype:", x3.dtype) #int64
+
+# array([[3, 5, 2, 4],
+#        [7, 6, 8, 8],
+#        [1, 6, 7, 7]])
+x2[2, -1] #7
+
+# Array Slicing
+x[start:stop:step]
+
+# Copy array
+x1_copy = x1.copy()
+
+# Concatenation
+x = np.array([1, 2, 3])
+y = np.array([3, 2, 1])
+np.concatenate([x, y]) #array([1, 2, 3, 3, 2, 1])
+
+# absolute
+np.abs(x) 
+
+# Bining
+bins = np.linspace(-5, 5, 20) # array from -5 to 5 step 20 
+
+# Sort
+np.sort(x) #quicksort algorithm
+np.argsort(x)
+np.sort(X, axis=0) # sort each column of X
+np.sort(X, axis=1) # sort each row of X
+
+```
+#### arithmetic operators implemented in NumPy 
+| Operator                                  | Equivalent ufunc | Description                         |  
+|-------------------------------------------|------------------|-------------------------------------|
+| +                                         | np.add           | Addition (e.g., 1 + 1 = 2)          |   
+| -                                         | np.subtract      | Subtraction (e.g., 3 - 2 = 1)       |   
+| -                                         | np.negative      | Unary negation (e.g., -2)           |   
+| *                                         | np.multiply      | Multiplication (e.g., 2 * 3 = 6)    |   
+| /                                         | np.divide        | Division (e.g., 3 / 2 = 1.5)        |   
+| //                                        | np.floor_divide  | Floor division (e.g., 3 // 2 = 1)   |   
+| **                                        | np.power         | Exponentiation (e.g., 2 ** 3 = 8)   |  
+| %                                         | np.mod           | Modulus/remainder (e.g., 9 % 4 = 1) |  
+
+#### aggregation functions
+| Function Name | NaN-safe Version | Description                               |  
+|---------------|------------------|-------------------------------------------|
+| np.sum        | np.nansum        | Compute sum of elements                   |  
+| np.prod       | np.nanprod       | Compute product of elements               |   
+| np.mean       | np.nanmean       | Compute mean of elements                  |  
+| np.std        | np.nanstd        | Compute standard deviation                |   
+| np.var        | np.nanvar        | Compute variance                          |  
+| np.min        | np.nanmin        | Find minimum value                        |  
+| np.max        | np.nanmax        | Find maximum value                        |  
+| np.argmin     | np.nanargmin     | Find index of minimum value               |   
+| np.argmax     | np.nanargmax     | Find index of maximum value               |  
+| np.median     | np.nanmedian     | Compute median of elements                |  
+| np.percentile | np.nanpercentile | Compute rank-based statistics of elements |   
+| np.any        | N/A              | Evaluate whether any elements are true    |   
+| np.all        | N/A              | Evaluate whether all elements are true    |  
+
+#### Operator
+| Operator | Equivalent ufunc | Operator | Equivalent ufunc |
+|----------|------------------|----------|------------------|
+| ==       | np.equal         | !=       | np.not_equal     |
+| <        | np.less          | <=       | np.less_equal    |
+| >        | np.greater       | >=       | np.greater_equal |
+| &        | np.bitwise_and   | \|       | np.bitwise_or    |
+| ^        | np.bitwise_xor   | ~        | np.bitwise_not   |
+
+```
 ### pandas
