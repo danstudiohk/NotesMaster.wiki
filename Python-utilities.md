@@ -17,3 +17,9 @@ class display(object):
                            for a in self.args)
 display('df1', 'df2')
 ```
+
+### Timing 
+```python
+%%time 
+%%timeit # for loop
+```
