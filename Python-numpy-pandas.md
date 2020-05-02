@@ -217,6 +217,8 @@ age = pd.cut(df['age'], [0, 18, 25, 35, 45, 55, 65])
 ```
 
 string method
+|          |              |              |              |
+|----------|--------------|--------------|--------------|
 | len()    | lower()      | translate()  | islower()    |
 | ljust()  | upper()      | startswith() | isupper()    |
 | rjust()  | find()       | endswith()   | isnumeric()  |
@@ -227,3 +229,23 @@ string method
 | lstrip() | swapcase()   | istitle()    | rpartition() |
 | sum()    |              |              |              |
 
+| Method          | Description                                                       |
+|-----------------|-------------------------------------------------------------------|
+| match()    | Call re.match() on each element, returning a boolean.                 |
+| extract()  | Call re.match() on each element, returning matched groups as strings. |
+| findall()  | Call re.findall() on each element                                     |
+| replace()  | Replace occurrences of pattern with some other string                 |
+| contains() | Call re.search() on each element, returning a boolean                 |
+| count()    | Count occurrences of pattern                                          |
+| split()    | Equivalent to str.split(), but accepts regexps                        |
+| rsplit()   | Equivalent to str.rsplit(), but accepts regexps                       |
+| get()           | Index each element                                                |
+| slice()         | Slice each element                                                |
+| slice_replace() | Replace slice in each element with passed value                   |
+| cat()           | Concatenate strings                                               |
+| repeat()        | Repeat values                                                     |
+| normalize()     | Return Unicode form of string                                     |
+| pad()           | Add whitespace to left, right, or both sides of strings           |
+| wrap()          | Split long strings into lines with length less than a given width |
+| join()          | Join strings in each element of the Series with passed separator  |
+| get_dummies()   | extract dummy variables as a dataframe                            |
