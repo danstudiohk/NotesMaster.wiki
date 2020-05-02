@@ -84,7 +84,7 @@ np.sort(X, axis=1) # sort each row of X
 | np.any        | N/A              | Evaluate whether any elements are true    |   
 | np.all        | N/A              | Evaluate whether all elements are true    |  
 
-#### Operator
+#### operator
 | Operator | Equivalent ufunc | Operator | Equivalent ufunc |
 |----------|------------------|----------|------------------|
 | ==       | np.equal         | !=       | np.not_equal     |
@@ -93,5 +93,66 @@ np.sort(X, axis=1) # sort each row of X
 | &        | np.bitwise_and   | \|       | np.bitwise_or    |
 | ^        | np.bitwise_xor   | ~        | np.bitwise_not   |
 
-```
 ### pandas
+```python
+# one dimension array -> Series
+# create by list
+data = pd.Series([0.25, 0.5, 0.75, 1.0],
+                 index=['a', 'b', 'c', 'd'])
+data['b'] # 0.5
+# create by dict
+population_dict = {'California': 38332521,
+                   'Texas': 26448193,
+                   'New York': 19651127,
+                   'Florida': 19552860,
+                   'Illinois': 12882135}
+population = pd.Series(population_dict)
+population['California']  # 38332521
+
+# two-dimensional object -> DataFrame
+states = pd.DataFrame({'population': population,
+                       'area': area})
+states.columns
+states['area'] # return area column
+
+# return only value in array
+data.values
+
+# transpose data
+data.T
+
+#index
+data.iloc[:3, :2] # using the implicit Python-style index
+data.loc[:'Illinois', :'pop'] # using the explicit index and column names
+data.ix[:3, :'pop'] # hybrid of iloc and loc
+
+```
+| Python Operator | Pandas Method(s)           |
+|-----------------|----------------------------|
+| +               | add()                      |
+| -               | sub(), subtract()          |
+| *               | mul(), multiply()          |
+| /               | truediv(), div(), divide() |
+| //              | floordiv()                 |
+| %               | mod()                      |
+| **              | pow()                      |
+
+```python
+# Missing Data  -> NaN 
+#isnull(): Generate a boolean mask indicating missing values
+data.isnull() # return Boolean 
+
+#notnull(): Opposite of isnull()
+data[data.notnull()] # return all not null record
+
+#dropna(): Return a filtered version of the data
+data.dropna() # same as data[data.notnull()]
+
+#fillna(): Return a copy of the data with missing values filled or imputed
+data.fillna(0) # fill with 0
+data.fillna(method='ffill') # fill with previous value (forward-fill)
+data.fillna(method='bfill') # fill with next value (back-fill)
+
+```
+
+
