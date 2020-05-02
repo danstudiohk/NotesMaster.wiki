@@ -173,6 +173,57 @@ pd.merge(df6, df7, how='outer') # outer join
 pd.merge(df6, df7, how='left') # left join
 pd.merge(df6, df7, how='right') # right join
 pd.merge(df8, df9, on="name", suffixes=["_L", "_R"]) # only join on name and the rest column will rename as XX_L and XX_R
+
+```
+aggregation function
+| Aggregation      | Description                     |
+|------------------|---------------------------------|
+| count()          | Total number of items           |
+| first(), last()  | First and last item             |
+| mean(), median() | Mean and median                 |
+| min(), max()     | Minimum and maximum             |
+| std(), var()     | Standard deviation and variance |
+| mad()            | Mean absolute deviation         |
+| prod()           | Product of all items            |
+| sum()            | Sum of all items                |
+
+```python
+# group by 
+df.groupby('key')['value'].sum() # return sum of value group by key
+df.groupby('key').aggregate(['min', np.median, max])   # return min, median & max of value group by key
+df.groupby('key').aggregate({'data1': 'min','data2': 'max'})   # return min, max of value group by key (but renamed by dict)
+
+# Filtering
+df.filter(df['value'] > 4) # same as where clause
+
+# Transformation
+df.groupby('key').transform(lambda x: x - x.mean()) # return subtracting the group-wise mean
+
+# apply method
+def norm_by_data2(x):
+    # x is a DataFrame of group values
+    x['data1'] /= x['data2'].sum()
+    return x
+df.groupby('key').apply(norm_by_data2) 
+
+# Pivot a level
+df.unstack()
+df.pivot_table('value', index='sex', columns='class')
+df.pivot_table(index='sex', columns='class',
+                    aggfunc={'survived':sum, 'fare':'mean'} , margins=True)  # with sub total
+
+# Bining
+age = pd.cut(df['age'], [0, 18, 25, 35, 45, 55, 65])
 ```
 
+string method
+| len()    | lower()      | translate()  | islower()    |
+| ljust()  | upper()      | startswith() | isupper()    |
+| rjust()  | find()       | endswith()   | isnumeric()  |
+| center() | rfind()      | isalnum()    | isdecimal()  |
+| zfill()  | index()      | isalpha()    | split()      |
+| strip()  | rindex()     | isdigit()    | rsplit()     |
+| rstrip() | capitalize() | isspace()    | partition()  |
+| lstrip() | swapcase()   | istitle()    | rpartition() |
+| sum()    |              |              |              |
 
