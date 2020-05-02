@@ -153,6 +153,26 @@ data.fillna(0) # fill with 0
 data.fillna(method='ffill') # fill with previous value (forward-fill)
 data.fillna(method='bfill') # fill with next value (back-fill)
 
+# Concatenation
+pd.concat([ser1, ser2]) # append series
+pd.concat([df1, df2]) # append dataframe
+df1.append(df2) # append dataframe
+pd.concat([df3, df4], axis='col') # join dataframe by index
+pd.concat([df5, df6], join='inner') # append only when both dataframe with same columns
+
+# make duplicate indices
+y.index = x.index 
+pd.concat([x, y], ignore_index=True) # Ignoring the index when appending
+pd.concat([x, y], keys=['x', 'y']) # MultiIndex keys
+
+# Merge
+pd.merge(df1, df2) # automatically joins using the column both have as a key.
+pd.merge(df1, df3, left_on="employee", right_on="name").drop('name', axis=1) # if the key is not same
+pd.merge(df6, df7, how='inner') # inner join  
+pd.merge(df6, df7, how='outer') # outer join
+pd.merge(df6, df7, how='left') # left join
+pd.merge(df6, df7, how='right') # right join
+pd.merge(df8, df9, on="name", suffixes=["_L", "_R"]) # only join on name and the rest column will rename as XX_L and XX_R
 ```
 
 
