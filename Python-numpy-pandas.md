@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 np.__version__
-pd,__version__
+pd.__version__
 ```
 ### numpy
 ```python
@@ -194,7 +194,7 @@ df.groupby('key').aggregate(['min', np.median, max])   # return min, median & ma
 df.groupby('key').aggregate({'data1': 'min','data2': 'max'})   # return min, max of value group by key (but renamed by dict)
 
 # Filtering
-df.filter(df['value'] > 4) # same as where clause
+df[df['Age'] == 18.0]
 
 # Transformation
 df.groupby('key').transform(lambda x: x - x.mean()) # return subtracting the group-wise mean
