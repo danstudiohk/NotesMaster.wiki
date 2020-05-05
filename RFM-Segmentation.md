@@ -19,4 +19,17 @@ Use quintiles (five equal groups) for increased granularity, but managing and ac
 | Quartile 4 (R=4) | Quartile 4 (F=4) | Quartile 4 (M=4)   |
 
 
+key RFM segments and marketing strategy
+
+![RFM model](https://github.com/danstudiohk/NotesMaster/blob/master/img/RFM%20model.png)
+![RFM dashboard](https://github.com/danstudiohk/NotesMaster/blob/master/img/rfm_dashboard.JPG)
+
+How to use:
+* Select an RFM segment to focus on (Best Customers, Almost Lost, etc.)
+* Create an hypothesis as to what would work best for this RFM segment
+* Define a goal for this email campaign and RFM segment
+* Setup email marketing conversion tracking
+* Create an alternate email version, tailored to the RFM segment on which you are focusing
+* Create an A/B testing email campaign, where the control group receives a generic version and the experiment group receives the RFM segment tailored email.
+* Analyze results and iterate; do more of what works and less of what doesn’t.
 
