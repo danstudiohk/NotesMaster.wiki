@@ -4,13 +4,16 @@ It is a customer segmentation technique that uses past purchase behavior to divi
 * MONETARY VALUE (M): Total money this customer spent
 > The lowest recency, highest frequency and monetary amounts are our best customers.
 
-Benefits of RFM Analysis
+**Benefits of RFM Analysis**
+
 * Increased customer retention
 * Increased response rate
 * Increased conversion rate
 * Increased revenue
 
-Use quintiles (five equal groups) for increased granularity, but managing and acting on 125 segments (5x5x5) is significantly more challenging.
+**Binning**
+
+Use binning (five equal groups) for increased granularity, but managing and acting on 125 segments (5x5x5) is significantly more challenging.
 | Recency (R)      | Frequency (F)    | Monetary Value (M) |
 |------------------|------------------|--------------------|
 | Quartile 1 (R=1) | Quartile 1 (F=1) | Quartile 1 (M=1)   |
@@ -19,12 +22,13 @@ Use quintiles (five equal groups) for increased granularity, but managing and ac
 | Quartile 4 (R=4) | Quartile 4 (F=4) | Quartile 4 (M=4)   |
 
 
-key RFM segments and marketing strategy
+**key RFM segments and marketing strategy**
 
 ![RFM model](https://github.com/danstudiohk/NotesMaster/blob/master/img/RFM%20model.png)
 ![RFM dashboard](https://github.com/danstudiohk/NotesMaster/blob/master/img/rfm_dashboard.JPG)
 
-How to use:
+**How to use:**
+
 * Select an RFM segment to focus on (Best Customers, Almost Lost, etc.)
 * Create an hypothesis as to what would work best for this RFM segment
 * Define a goal for this email campaign and RFM segment
