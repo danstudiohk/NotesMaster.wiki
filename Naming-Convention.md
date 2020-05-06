@@ -55,3 +55,6 @@ total = (first_variable
 from mypkg import example1, \
     example2, example3
 ```
+
+
+reference: https://realpython.com/python-pep8/
