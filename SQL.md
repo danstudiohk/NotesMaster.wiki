@@ -14,7 +14,7 @@ DELETE FROM ... WHERE ...
 | select id from df <br> where sex= 'M'             | df[df.sex == 'M'].id                  |
 | select id, type from df <br> where sex= 'M'       | df[df.sex == 'M']['id','type']        |
 | select id, type from df <br> where a = 'A' <br> and b= 100 | df[(df.a == 'A') & (df.b== 100)]['id','type']  |
-| select id, type from df <br> where a = 'A' <br> order by type desc | df[df.a == 'A'].sort_values('type',ascending=False) |
+| select id, type from df <br> where a = 'A' <br> order by type desc | df[df.a == 'A'].sort_values('type',ascending=False) 
 | select * from df <br> where a in ('A', 'B')       | df[df.a.isin(['A', 'B'])] |
 | select * from df <br> where a not in ('A', 'B')   | df[~df.a.isin(['A', 'B'])] |
 | select id, sex, count(*) from df <br> group by id, sex | df.groupby(['id', 'sex']).size() |
@@ -26,5 +26,3 @@ DELETE FROM ... WHERE ...
 | select * from df_a outer join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='outer ')
 | select * from df_a union all select * from df_b | pd.concat(df_a, df_b) |
 
-
-### data manipulation language (DML)
