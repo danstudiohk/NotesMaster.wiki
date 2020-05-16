@@ -7,4 +7,4 @@
 | select id from df where sex= 'M'             | df[df.sex == 'M'].id                  |
 | select id, type from df where sex= 'M'       | df[df.sex == 'M']['id','type']        |
 | select distinct id from df                   | df.id.unique()                        |
-| select * from df <br> where a = 'A' <br> and b= 100 | df[(df.a == 'A') & (df.b== 100)]  |
+| select id, type from df <br> where a = 'A' <br> and b= 100 | df[(df.a == 'A') & (df.b== 100)]['id','type']  |
