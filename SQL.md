@@ -1,13 +1,30 @@
-### Basic
+
+``` SQL
+SELECT ... FROM ... WHERE ...   
+INSERT INTO ... VALUES ...  
+UPDATE ... SET ... WHERE ...  
+DELETE FROM ... WHERE ...  
+```
 
 | SQL                                          | pandas                                |
 |----------------------------------------------|---------------------------------------|
 | select * from df                             | df                                    |
 | select * from df limit 3                     | df.head(3)                            |
+| select distinct id from df                   | df.id.unique()                        |
 | select id from df <br> where sex= 'M'             | df[df.sex == 'M'].id                  |
 | select id, type from df <br> where sex= 'M'       | df[df.sex == 'M']['id','type']        |
-| select distinct id from df                   | df.id.unique()                        |
 | select id, type from df <br> where a = 'A' <br> and b= 100 | df[(df.a == 'A') & (df.b== 100)]['id','type']  |
 | select id, type from df <br> where a = 'A' <br> order by type desc | df[df.a == 'A'].sort_values('type',ascending=False) |
 | select * from df <br> where a in ('A', 'B')       | df[df.a.isin(['A', 'B'])] |
 | select * from df <br> where a not in ('A', 'B')   | df[~df.a.isin(['A', 'B'])] |
+| select id, sex, count(*) from df <br> group by id, sex | df.groupby(['id', 'sex']).size() |
+| select id from df <br> order by size desc limit 20 offset 10 | df.nlargest(20, columns='size').tail(10) |
+| select max(size ), min(size ), avg(size ), median(size ) from df | df.agg({'size ': ['min', 'max', 'mean', 'median']}) |
+| select * from df_a join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='inner')
+| select * from df_a left join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='left')
+| select * from df_a right join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='right')
+| select * from df_a outer join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='outer ')
+| select * from df_a union all select * from df_b | pd.concat(df_a, df_b) |
+
+
+### data manipulation language (DML)
