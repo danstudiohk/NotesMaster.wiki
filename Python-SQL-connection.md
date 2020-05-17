@@ -40,6 +40,7 @@ select([census.columns.pop2008, state_fact.columns.abbreviation])
 ```python
 import sqlite3
 conn = sqlite3.connect("database.db")
+sqlite_db = create_engine('sqlite:///:memory:') # in-memory database
 cur = conn.cursor()
 #cur.execute("select * from airlines limit 5;")
 #results = cur.fetchall()
