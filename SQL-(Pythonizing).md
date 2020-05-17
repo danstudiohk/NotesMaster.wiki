@@ -29,3 +29,8 @@ DELETE FROM ... WHERE ...
 | rank() over(partition by customer_id order by order_date)| orders.groupby(['Customer ID'])['Order Date'].rank(method='min') |
 | dense_rank() over(partition by customer_id order by order_date) | orders.groupby(['Customer ID'])['Order Date'].rank(method='dense') |
 | SUM(...) over(partition by ... order by .. rows unbounded preceding) | orders.groupby(['Customer ID', 'Order Month'])['Amount Paid (£)'].cumsum() |
+|avg(amount_paid) over(partition by customer_id, order_month) | orders.groupby(['Customer ID', 'Order Month'])['Amount Paid (£)'].transform('mean').round(1) |
+|lag(adj_close, 1) over(partition by symbol order by date)|stocks.groupby('Symbol')['Adj Close'].shift(-1)|
+|lag(adj_close, 7) over(partition by symbol order by date)|stocks.groupby('Symbol')['Adj Close'].shift(-7)|
+|[(Adj Close / Lag1) - 1] x 100 as chg|stocks.groupby('Symbol')['Adj Close'].pct_change(-1).round(2)|
+
