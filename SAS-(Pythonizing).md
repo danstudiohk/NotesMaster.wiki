@@ -59,6 +59,19 @@ run;
 
 
 
+### Conversion of SAS Dataset to Dataframe in Python
+
+```python
+#Export Dataframe to SAS dataset
+import saspy
+# Create SAS session
+sas = saspy.SASsession()
+# Create SAS library
+sas.saslib('test', path="C:/test")
+# Convert Dataframe to SAS dataset
+sas.dataframe2sasdata(df=sasdt, table='test2', libref='test') 
+```
+
 
 https://www.pharmasug.org/proceedings/2019/AP/PharmaSUG-2019-AP-212.pdf
 
