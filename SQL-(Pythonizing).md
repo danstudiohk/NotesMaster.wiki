@@ -25,4 +25,7 @@ DELETE FROM ... WHERE ...
 | select * from df_a right join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='right')
 | select * from df_a outer join df_b on a.id = b.id | df_a.merge(df_b, left_on='id', right_on='id', how='outer ')
 | select * from df_a union all select * from df_b | pd.concat(df_a, df_b) |
-
+| row number() over(partition by customer_id order by order_date) | orders.groupby(['Customer ID'])['Order Date'].rank(method='first')  |
+| rank() over(partition by customer_id order by order_date)| orders.groupby(['Customer ID'])['Order Date'].rank(method='min') |
+| dense_rank() over(partition by customer_id order by order_date) | orders.groupby(['Customer ID'])['Order Date'].rank(method='dense') |
+| SUM(...) over(partition by ... order by .. rows unbounded preceding) | orders.groupby(['Customer ID', 'Order Month'])['Amount Paid (£)'].cumsum() |
