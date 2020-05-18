@@ -17,6 +17,7 @@ DELETE FROM ... WHERE ...
 | select id, type from df <br> where a = 'A' <br> order by type desc | df[df.a == 'A'].sort_values('type',ascending=False) 
 | select * from df <br> where a in ('A', 'B')       | df[df.a.isin(['A', 'B'])] |
 | select * from df <br> where a not in ('A', 'B')   | df[~df.a.isin(['A', 'B'])] |
+| select * from df <br> where a >= b | df[df.A > df.B] <br> df.query('A > B') |
 | select id, sex, count(*) from df <br> group by id, sex | df.groupby(['id', 'sex']).size() |
 | select id from df <br> order by size desc limit 20 offset 10 | df.nlargest(20, columns='size').tail(10) |
 | select max(size ), min(size ), avg(size ), median(size ) from df | df.agg({'size ': ['min', 'max', 'mean', 'median']}) |
