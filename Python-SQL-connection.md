@@ -5,6 +5,14 @@ df = pd.read_csv('data.csv')
 df = pd.read_excel('data.xlsx',sheet_name='data',header=1)
 ```
 
+### pandasql
+```python
+from pandasql import sqldf
+q="""SELECT DISTINCT tenure FROM df;"""
+pysqldf = lambda q: sqldf(q, globals())
+a_df = pysqldf(q)
+```
+
 ### sqlalchemy (connect with query)
 ```python
 import sqlalchemy as db
