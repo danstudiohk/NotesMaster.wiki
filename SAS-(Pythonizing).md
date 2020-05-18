@@ -54,8 +54,7 @@ run;
 | data c141663 ; <br> set sdtmct ; <br> where find(codelistitem,'STR01')>0;<br>run;                                                                            | c141663 = sdtmct[sdtmct['CodeListItem'].str.find('STR01')>0]                                                                                                                                                     |
 | proc sort data=AE ; <br> by USUBJID descending AETERM ; <br>run ;                                                                                            | AE.sort_values(by=['USUBJID','AETERM'],ascending=[False,True])                                                                                                                                                   |
 | proc sort nodupkey data=VS out=vs2;<br> by usubjid vstestcd ;<br>run;                                                                                        | vs2=vs.drop_duplicates(subset=['usubjid','vstestcd'])                                                                                                                                                            |
-| data ae2 ;<br> merge ae(in=inae) <br>       suppae(in=insupp where=(qnam eq 'qnam1')) ;<br> by usubjid ;<br> if inae ;<br>run;                               | ae2=pd.merge(ae,suppae[suppae['qnam']=='qnam1'],how='left',on='usubjid')                                                                                                                                         |
-|                                                                                                                                                              |                                                                                                                                                                                                                  |
+| data ae2 ;<br> merge ae(in=inae) <br>       suppae(in=insupp where=(qnam eq 'qnam1')) ;<br> by usubjid ;<br> if inae ;<br>run;                               | ae2=pd.merge(ae,suppae[suppae['qnam']=='qnam1'],how='left',on='usubjid')                                                                                                                                                                                                                                                                                              
 
 
 
@@ -70,6 +69,19 @@ sas = saspy.SASsession()
 sas.saslib('test', path="C:/test")
 # Convert Dataframe to SAS dataset
 sas.dataframe2sasdata(df=sasdt, table='test2', libref='test') 
+```
+
+### replace 
+
+```python
+#replace 'No internet service' to No for the following columns
+replace_cols = [ 'OnlineSecurity', 'OnlineBackup', 'DeviceProtection',
+                'TechSupport','StreamingTV', 'StreamingMovies']
+for i in replace_cols : 
+    telcom[i]  = telcom[i].replace({'No internet service' : 'No'})
+    
+#replace values
+telcom["SeniorCitizen"] = telcom["SeniorCitizen"].replace({1:"Yes",0:"No"})
 ```
 
 
