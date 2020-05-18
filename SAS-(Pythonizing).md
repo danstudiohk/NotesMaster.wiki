@@ -71,7 +71,7 @@ sas.saslib('test', path="C:/test")
 sas.dataframe2sasdata(df=sasdt, table='test2', libref='test') 
 ```
 
-### replace 
+### replace value for multiple columns
 
 ```python
 #replace 'No internet service' to No for the following columns
@@ -84,6 +84,35 @@ for i in replace_cols :
 telcom["SeniorCitizen"] = telcom["SeniorCitizen"].replace({1:"Yes",0:"No"})
 ```
 
+### proc format with range
+```python
+#Tenure to categorical column
+def tenure_lab(telcom) :
+    
+    if telcom["tenure"] <= 12 :
+        return "Tenure_0-12"
+    elif (telcom["tenure"] > 12) & (telcom["tenure"] <= 24 ):
+        return "Tenure_12-24"
+    elif (telcom["tenure"] > 24) & (telcom["tenure"] <= 48) :
+        return "Tenure_24-48"
+    elif (telcom["tenure"] > 48) & (telcom["tenure"] <= 60) :
+        return "Tenure_48-60"
+    elif telcom["tenure"] > 60 :
+        return "Tenure_gt_60"
+telcom["tenure_group"] = telcom.apply(lambda telcom:tenure_lab(telcom),
+                                      axis = 1)
+```
+
+### data overview 
+
+```python
+print ("Rows     : " ,telcom.shape[0])
+print ("Columns  : " ,telcom.shape[1])
+print ("\nFeatures : \n" ,telcom.columns.tolist())
+print ("\nMissing values :  ", telcom.isnull().sum().values.sum())
+print ("\nUnique values :  \n",telcom.nunique())
+
+```
 
 https://www.pharmasug.org/proceedings/2019/AP/PharmaSUG-2019-AP-212.pdf
 
