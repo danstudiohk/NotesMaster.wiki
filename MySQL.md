@@ -25,3 +25,14 @@ select * from subtable
 where a in ('A','B','C')
 
 ```
+
+
+
+### Slowly Changing Dimensions
+To track data changes
+- Type 0 - The passive method
+- Type 1 - Overwriting the old value
+- Type 2 - Creating a new additional record (with version no OR start_date/end_date OR Current_flag
+- Type 3 - Adding a new column (org_catergory and current_catergory)
+- Type 4 - Using historical table (table with current value only and history table for changing data capture)
+- Type 6 - Combine approaches of types 1,2,3 (1+2+3=6)
