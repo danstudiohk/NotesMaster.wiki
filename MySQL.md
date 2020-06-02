@@ -26,7 +26,17 @@ where a in ('A','B','C')
 
 ```
 
-
+### Procedure
+``` sql
+CREATE Procedure Procedure_Name
+ (
+ //Parameters
+ )
+ AS
+ BEGIN
+ SQL statements in stored procedures to update/retrieve records
+ END
+```
 
 ### Slowly Changing Dimensions
 To track data changes
