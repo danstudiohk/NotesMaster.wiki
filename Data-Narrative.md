@@ -11,3 +11,13 @@ It can be seen that the number of male customer fell slightly from 1000 in 2000 
 The number of female customers is relatively low, starting at 500 in 2000. However, while the number of men decreased, the number of women increased. Female customer grew steadily bu 200 each decade. This led to a rise in the total number of customer from 16000 to 18000 in this period.
 Men continue to make up the majority of customers. However, the proportion of Female customers increased sharply in this period. In 2000 there was 1 woman to every 7 men, but by 2012 this had narrowed to 1 woman to every 2 men.
 Overall, we can see a clear upward trend in the number of female customers, while the number of male customer seems to have leveled off.
+
+
+### Verbs: 
+rise, increase, grow, go up to, climb, boom, peak, fall, decline, decrease, drop, dip, go down, reduce, level up, remain stable, no change, remain steady, stay constant, stay, maintain the same level, crash, collapse, plunge, plummet.
+
+### Adjectives: 
+sharp, rapid, huge, dramatic, substantial, considerable, significant, slight, small, minimal, massive.
+
+### Adverbs:
+dramatically, rapidly, hugely, massive, sharply, steeply, considerably, substantially, significantly, slightly, minimally, markedly.
