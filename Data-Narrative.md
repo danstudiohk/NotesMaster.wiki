@@ -13,6 +13,17 @@
 - Shopping mall C is more than 11 times bigger than the average across the 90 shopping malls.
 - To sum up, it can be seen that…
 
+Verbs:
+rise, increase, grow, go up to, climb, boom, peak, fall, decline, decrease, drop, dip, go down, reduce, level up, remain stable, no change, remain steady, stay constant, stay, maintain the same level, crash, collapse, plunge, plummet.
+
+Adjectives:
+sharp, rapid, huge, dramatic, substantial, considerable, significant, slight, small, minimal, massive.
+
+Adverbs:
+dramatically, rapidly, hugely, massive, sharply, steeply, considerably, substantially, significantly, slightly, minimally, markedly, Most strikingly
+
+
+## IELTS sample
 
 This Chart measures Sales by Mall.
 - Total Sales is 1M across all 90 shopping malls.
@@ -28,20 +39,6 @@ The number of female customers is relatively low, starting at 500 in 2000. Howev
 Men continue to make up the majority of customers. However, the proportion of Female customers increased sharply in this period. In 2000 there was 1 woman to every 7 men, but by 2012 this had narrowed to 1 woman to every 2 men.
 Overall, we can see a clear upward trend in the number of female customers, while the number of male customer seems to have leveled off.
 
-
-### Verbs: 
-rise, increase, grow, go up to, climb, boom, peak, fall, decline, decrease, drop, dip, go down, reduce, level up, remain stable, no change, remain steady, stay constant, stay, maintain the same level, crash, collapse, plunge, plummet.
-
-### Adjectives: 
-sharp, rapid, huge, dramatic, substantial, considerable, significant, slight, small, minimal, massive.
-
-### Adverbs:
-dramatically, rapidly, hugely, massive, sharply, steeply, considerably, substantially, significantly, slightly, minimally, markedly, Most strikingly
-
-
-
-
-## IELTS sample
 The bar chart illustrates the reasons men and women chose to work from home in 2019. 
 Overall, saving money was the main reason for both males and females (45% and 42% respectively). In contrast, approximately a quarter of males put productivity as a reason, which was twice as high as the female response (24% and 11% respectively). For childcare, the pattern was different again with almost a quarter of females giving this reason compared to very few males (4%).
 
