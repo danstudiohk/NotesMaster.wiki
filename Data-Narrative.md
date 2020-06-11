@@ -20,7 +20,7 @@ rise, increase, grow, go up to, climb, boom, peak, fall, decline, decrease, drop
 sharp, rapid, huge, dramatic, substantial, considerable, significant, slight, small, minimal, massive.
 
 ### Adverbs:
-dramatically, rapidly, hugely, massive, sharply, steeply, considerably, substantially, significantly, slightly, minimally, markedly.
+dramatically, rapidly, hugely, massive, sharply, steeply, considerably, substantially, significantly, slightly, minimally, markedly, Most strikingly
 
 
 
