@@ -47,3 +47,4 @@ There was also a fluctuation in attitudes to library resources, rising from 86 p
 There was a direct link between
 There was a surge in the number of cases from 50,000 to approximately 170,000
 This resulted in a dramatic decline in 
+This graph shows the kinds of activities done by old people in their spare time, covering a period from the 1980s to now in the United States. 
