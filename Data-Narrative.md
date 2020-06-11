@@ -1,3 +1,19 @@
+The above chart illustrates / compares / shows 
+the number of transactions by different redemption items during 2010 to 2020 (between the years 2000 and 2020 at 10 – year intervals).
+Overall, product A was the main reason for redemption for both group A and Group B (45% and 42 % respectively.
+The vast majority of group A redeemed the product B (81%) contrasting with a minority of group B (6%) redeeming similar items.
+There was a clear upward trend in the number of customers with 
+Sales was highly concentrated with just 12 of the 90 shopping malls (10%) representing 90% of the total.
+This pattern was reversed when examining
+When we compare the projected increases in redemption by 2050, the percentage will continue to grow at the same speed,
+The difference between the total spending on fuel by the poorest and the richest is greater in the area A than in the area B
+There was a direct link between
+There was a surge in the number of cases from 100 to 100000
+fell slightly from / This resulted in a dramatic decline in
+Shopping mall C is more than 11 times bigger than the average across the 90 shopping malls.
+To sum up, it can be seen that…
+
+
 This Chart measures Sales by Mall.
 - Total Sales is 1M across all 90 shopping malls.
 - The distribution from 10K (shopping mall A) to 50K (shopping mall Z), a difference of 40K.
