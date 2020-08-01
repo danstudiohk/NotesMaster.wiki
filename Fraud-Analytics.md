@@ -19,3 +19,5 @@
 if (weight > 1000) then 
    flag user account as spammer
 ```
+
+![](https://github.com/danstudiohk/NotesMaster/blob/master/img/Fraud%20detection%20comparison.JPG)
